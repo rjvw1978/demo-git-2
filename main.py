@@ -1,5 +1,7 @@
 from persona import Persona
 
+# main.py
+# This script creates instances of the Persona class and demonstrates its methods.
 ana=Persona("Ana","López","4544444")
 juan=Persona("Juan", "Perez","454545454")
 
